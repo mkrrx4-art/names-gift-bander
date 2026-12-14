@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>إهداء وتقدير — الأستاذ بندر الدهيش</title>
+    
+    <!-- تحميل Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- تحميل خط IBM Plex Sans Arabic الرسمي والأصيل -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"IBM Plex Sans Arabic"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+                    },
+                    colors: {
+                        paper: '#FAFAFA',
+                        ink: '#111111',
+                        charcoal: '#2C2C2E',
+                        silver: {
+                            100: '#F2F2F7',
+                            200: '#E5E5EA',
+                            300: '#D1D1D6',
+                            400: '#A1A1A6',
+                            500: '#6E6E73',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* إعدادات أساسية تحاكي الورق الفاخر والطباعة الكلاسيكية */
+        html, body {
+            background-color: #FAFAFA;
+            color: #111111;
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
+            overflow-x: hidden;
+        }
+
+        /* حركة دخول هادئة وانسيابية */
+        @keyframes editorialFade {
+            from {
+                opacity: 0;
+                transform: translateY(8px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .editorial-reveal {
+            animation: editorialFade 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+            opacity: 0;
+        }
+
+        .stagger-1 { animation-delay: 0.05s; }
+        .stagger-2 { animation-delay: 0.18s; }
+        .stagger-3 { animation-delay: 0.30s; }
+        .stagger-4 { animation-delay: 0.42s; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between selection:bg-ink selection:text-white">
+
+    <!-- حاوية تحريرية ضيقة ومتزنة تمنح النص مساحة تنفس واسعة -->
+    <main class="w-full max-w-[620px] mx-auto px-6 sm:px-10 pt-16 pb-20 sm:pt-24 sm:pb-28">
+        
+        <!-- الترويسة العليا -->
+        <header class="editorial-reveal stagger-1">
+            <div class="text-xs sm:text-[13px] font-medium text-silver-500 tracking-wide mb-5">
+                كوهورت 24.56
+            </div>
+
+            <p class="text-sm sm:text-base font-normal text-silver-500 mb-2">
+                إهداء وتقدير
+            </p>
+
+            <h1 class="text-3xl sm:text-[42px] font-semibold text-ink tracking-tight leading-[1.25]">
+                الأستاذ بندر الدهيش
+            </h1>
+        </header>
+
+        <!-- خط فاصل فضي رفيع -->
+        <hr class="border-0 border-t border-silver-200 my-10 sm:my-12 editorial-reveal stagger-2">
+
+        <!-- نص الإهداء الرسمي -->
+        <section class="editorial-reveal stagger-2">
+            <p class="text-[16px] sm:text-[18px] font-normal text-charcoal leading-[1.95] sm:leading-[2]">
+                تقديرًا وعرفانًا بجهودكم المخلصة، وعطائكم المعرفي طوال فترة دراستنا، نتقدم إليكم بجزيل الشكر والامتنان على ما قدمتموه لنا من توجيهٍ ودعمٍ كان له الأثر الأكبر في مسيرتنا.
+            </p>
+        </section>
+
+        <!-- خط فاصل فضي رفيع -->
+        <hr class="border-0 border-t border-silver-200 my-10 sm:my-12 editorial-reveal stagger-3">
+
+        <!-- قائمة الأسماء بأسلوب طباعي نظيف بدون صناديق أو ترقيم -->
+        <section class="editorial-reveal stagger-3">
+            <h2 class="text-xs sm:text-[13px] font-medium text-silver-500 mb-7 sm:mb-8">
+                هذه الهدية مقدمة من
+            </h2>
+
+            <!-- شبكة من عمودين بخطوط فصل أفقية دقيقة جداً -->
+            <div id="roster-list" class="grid grid-cols-2 gap-x-8 sm:gap-x-14">
+                <!-- يتم توليد الأسماء الثلاثة والعشرين هنا بانسيابية -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- تذييل الصفحة -->
+    <footer class="w-full max-w-[620px] mx-auto px-6 sm:px-10 pb-12 editorial-reveal stagger-4">
+        <div class="border-t border-silver-200 pt-6 flex items-center justify-between text-xs text-silver-400 font-normal">
+            <span>ذكرى ختام الفصل الدراسي</span>
+            <span>مع خالص التقدير</span>
+        </div>
+    </footer>
+
+    <script>
+        // قائمة الأسماء الثلاثة والعشرين كما وردت تماماً
+        const names = [
+            "محمد الفيفي",
+            "ريان الغامدي",
+            "ناصر علوي",
+            "بندر العتيبي",
+            "لؤي العنزي",
+            "عبدالله الظفيري",
+            "يحيى الاحمري",
+            "ماجد الرويلي",
+            "حسين المهري",
+            "سليمان البطي",
+            "نواف ال مفطر",
+            "سعود عسيري",
+            "راكان الحربي",
+            "سلطان الحربي",
+            "أبراهيم الرويلي",
+            "عزام اللهيب",
+            "تركي الاسمري",
+            "عبدالعزيز الزهراني",
+            "عبدالله الحارثي",
+            "عبدالرحمن القحطاني",
+            "محمد فقيه",
+            "هيثم الزهراني",
+            "سياف الشهراني"
+        ];
+
+        const rosterContainer = document.getElementById('roster-list');
+
+        names.forEach((studentName, index) => {
+            const item = document.createElement('div');
+            
+            // إضافة خط فضي رفيع أسفل كل صف باستثناء الصف الأخير
+            const lastRowStartIndex = Math.floor((names.length - 1) / 2) * 2;
+            const isLastRow = index >= lastRowStartIndex;
+            item.className = `py-3.5 text-[15px] sm:text-[16px] font-normal text-ink ${
+                !isLastRow ? 'border-b border-silver-200/80' : ''
+            }`;
+            
+            item.textContent = studentName;
+            rosterContainer.appendChild(item);
+        });
+    </script>
+</body>
+</html>
